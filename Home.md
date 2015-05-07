@@ -1,5 +1,5 @@
 # MyHonors Development Wiki
-Welcome to the MyHonors Development Wiki, a detailed walkthrough of the development process of MyHonors (Web).
+Welcome to the MyHonors Development Wiki, a detailed walkthrough of the development process of MyHonors (Web). All the development process is documented here as much as possible to ease in of someone contributing to the MyHonors web platform.
 
 ## Features
 The student-centric features are:
