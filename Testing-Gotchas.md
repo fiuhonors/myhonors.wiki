@@ -1,0 +1,1 @@
+* `Promise.then()` callbacks do not fire until the Angular digest cycle runs, even if the promise is already resolved or rejected. - [see an example](http://jsfiddle.net/BinaryMuse/sCs2H/)
