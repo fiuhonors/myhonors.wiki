@@ -29,4 +29,4 @@ To keep MyHonors highly scalable, it needs to follow a certain discipline in its
 * Make sure that tests pass and that you are in sync with the current master branch before making a pull request/merge to the master branch!
 * Follow John Papa's [Angular Style Guide](https://github.com/johnpapa/angular-styleguide) as much as you can.
 * Overview of [Javascript, including ES6/ES7](https://github.com/airbnb/javascript).
-* Follow the [style guide](https://github.com/FIU honors/MyHonors/wiki/Style-Guide).
+* Follow the [style guide](https://github.com/fiuhonors/myhonors/wiki/Style-Guide).
