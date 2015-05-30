@@ -27,7 +27,6 @@ To keep MyHonors highly scalable, it needs to follow a certain discipline in its
 
 * Always write your tests before you write your code - Behavior Driven Development!
 * Make sure that tests pass and that you are in sync with the current master branch before making a pull request/merge to the master branch!
-* Follow John Papa's [Angular Style Guide](https://github.com/johnpapa/angular-styleguide)!
-* Overview of [Javascript, including ES6/ES7](https://github.com/airbnb/javascript)!
-
-For more information, do not hesitate to check out the [Wiki](https://github.com/fiuhonors/myhonors/wiki)!
+* Follow John Papa's [Angular Style Guide](https://github.com/johnpapa/angular-styleguide) as much as you can.
+* Overview of [Javascript, including ES6/ES7](https://github.com/airbnb/javascript).
+* Follow the [style guide](https://github.com/FIU honors/MyHonors/wiki/Style-Guide).
