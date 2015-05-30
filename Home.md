@@ -6,7 +6,7 @@ Welcome to the MyHonors Development Wiki, a detailed walkthrough of the developm
 1. Setup the appropriate configuration settings (keys, reference URLs, etc.) at `app/.config.js`.
 2. `npm install` to install all of our development dependencies.
 3. `bower install` to install all of our front-end dependencies.
-4. `gulp` to run gulp, our task runner that automates things like SASS to CSS compilation, JS minification and uglifying, JSX and/or Typescript to JS compilation.ss
+4. `gulp` to run gulp, our task runner that automates things like SASS to CSS compilation, JS minification and uglifying, JSX and/or Typescript to JS compilation.
 
 ## Technology
 MyHonors uses a myriad of web technologies. Some frameworks, tools, and libraries that are used are:
