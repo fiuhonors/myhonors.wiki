@@ -1,6 +1,7 @@
 ## User Roles
 
 User roles, from lowest typical permissions to highest typical permissions, are:
+
 1. alumni
 2. student
 3. eventAdmin, volunteerActivityAdmin, clubAdmin, careerAdmin, crsAdmin, portfolioAdmin, archAdmin
