@@ -1,4 +1,4 @@
-Described below is the way that our database is denormalized (since we will be primarily using NoSQL solutions like Firebase and Apache PouchDB).
+Described below is the way that our database is denormalized (since we will be primarily using NoSQL solutions like Firebase and Apache PouchDB). We never use an array, so if a structure looks like it would fit an array, we are instead using the push() method of Firebase, creating a random key that has an object value.
 
 
 ***
