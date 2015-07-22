@@ -2,11 +2,12 @@
 
 User roles, from lowest typical permissions to highest typical permissions, are:
 
-1. alumni
-2. student
-3. eventAdmin, volunteerActivityAdmin, clubAdmin, careerAdmin, crsAdmin, portfolioAdmin, archAdmin
-4. staff
-5. admin
+1. isThirdParty
+2. isAlumni
+3. isStudent
+4. isArchAdmin, isCareerAdmin, isCitizenshipAdmin, isClubAdmin, isEventAdmin, isCrsAdmin, isPortfolioAdmin
+5. isStaff
+6. isAdmin - can manage user roles and has full site control
 
 
 ## Features
