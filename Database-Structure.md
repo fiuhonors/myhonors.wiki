@@ -12,11 +12,10 @@ users (pantherId)
   * eventsAttended:			[eventId: {name, types, dateStart, dateEnd}]
   * eventsRsvp: 			[eventId: {name, types, dateStart, dateEnd}]
   * volunteerActivity: 		[volunteerActivityId: {name, dateStart, dateEnd, hours, status, agency}]
-  * profile
-    * dateGraduation
-    * imageUrl
-    * shirtSize
-    * studyTypes: 			[settings/studyTypeId]
+  * dateGraduation
+  * imageUrl
+  * shirtSize
+  * studyTypes: 			[settings/studyTypeId]
 
 ***
 
