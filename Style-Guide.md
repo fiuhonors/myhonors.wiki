@@ -1,4 +1,4 @@
-* Tabs, not spaces
+* Spaces, not Tabs
 * 80 character limit per line
 * Multi-line statements
   * `if` statements
